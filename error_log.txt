@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "C:\Users\Кристина\PycharmProjects_5\Fitness-center\ui\main_window.py", line 88, in handle_login_success
+    self.setup_interface_by_role()
+  File "C:\Users\Кристина\PycharmProjects_5\Fitness-center\ui\main_window.py", line 104, in setup_interface_by_role
+    self.init_widgets()
+  File "C:\Users\Кристина\PycharmProjects_5\Fitness-center\ui\main_window.py", line 122, in init_widgets
+    self.schedule_widget = ScheduleWidget(self.club, self.current_client, self.update_profile)
+  File "C:\Users\Кристина\PycharmProjects_5\Fitness-center\ui\widgets\schedule_widget.py", line 22, in __init__
+    self.init_ui()
+  File "C:\Users\Кристина\PycharmProjects_5\Fitness-center\ui\widgets\schedule_widget.py", line 67, in init_ui
+    self.search_input.textChanged.connect(self.filter_schedules)
+AttributeError: 'ScheduleWidget' object has no attribute 'filter_schedules'
